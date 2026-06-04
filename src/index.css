@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-gray-50 text-slate-900 antialiased min-h-screen;
+    font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-[#DDA63A] text-white px-6 py-3 rounded-full hover:bg-[#F57C00] transition-all duration-300 font-semibold;
+  }
+  .btn-secondary {
+    @apply border-2 border-[#DDA63A] text-[#DDA63A] px-6 py-3 rounded-full hover:bg-[#DDA63A] hover:text-white transition-all duration-300 font-semibold;
+  }
+  .card {
+    @apply bg-white rounded-3xl shadow-xl hover:shadow-2xl transition-shadow duration-300 overflow-hidden;
+  }
+}
