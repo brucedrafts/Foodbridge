@@ -29,4 +29,4 @@ export const DonationProvider = ({ children }) => {
       {children}
     </DonationContext.Provider>
   );
-};
+}

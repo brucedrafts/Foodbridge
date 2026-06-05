@@ -14,19 +14,19 @@ L.Icon.Default.mergeOptions({
 const HungerMap = () => {
   const [mapData, setMapData] = useState({
     donationSpots: [
-      { id: 1, name: 'Downtown Food Bank', lat: 40.7128, lng: -74.0060, type: 'food-bank', donations: 500 },
-      { id: 2, name: 'Community Kitchen', lat: 40.7580, lng: -73.9855, type: 'community', donations: 300 },
-      { id: 3, name: 'Fresh Market Donation', lat: 40.7282, lng: -73.7949, type: 'donor', donations: 150 },
-      { id: 4, name: 'Sunrise Shelter', lat: 40.7489, lng: -73.9680, type: 'shelter', donations: 200 }
+      { id: 1, name: 'Lagos Food Relief Center', lat: 6.5244, lng: 3.3792, type: 'food-bank', donations: 500 },
+      { id: 2, name: 'Kinshasa Community Kitchen', lat: 4.2634, lng: 15.2429, type: 'community', donations: 300 },
+      { id: 3, name: 'Accra Market Donation Hub', lat: 5.6037, lng: -0.1870, type: 'donor', donations: 150 },
+      { id: 4, name: 'Addis Ababa Shelter', lat: 9.0320, lng: 38.7469, type: 'shelter', donations: 200 }
     ],
     hungerHotspots: [
-      { lat: 40.7200, lng: -73.9900, intensity: 0.8 },
-      { lat: 40.7400, lng: -73.9200, intensity: 0.6 },
-      { lat: 40.7700, lng: -73.9500, intensity: 0.9 }
+      { lat: 2.0469, lng: 45.3182, intensity: 0.9 },
+      { lat: -6.7924, lng: 39.2083, intensity: 0.8 },
+      { lat: 12.5657, lng: 15.5007, intensity: 0.85 }
     ]
   });
 
-  const center = [40.7128, -74.0060];
+  const center = [0, 20];
 
   const getMarkerColor = (type) => {
     switch(type) {
